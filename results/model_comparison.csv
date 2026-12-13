@@ -1,0 +1,4 @@
+model,trials,val_f1,test_f1,test_auc,config
+lgbm,9,0.703,0.712,0.888,"{'n_estimators': 9, 'num_leaves': 6, 'min_child_samples': 38, 'learning_rate': 1.0, 'log_max_bin': 5, 'colsample_bytree': 0.5859535159573535, 'reg_alpha': 0.0009765625, 'reg_lambda': 4.532810617803917, 'FLAML_sample_size': 73102}"
+xgboost,2,0.687,0.701,0.88,"{'n_estimators': 40, 'max_leaves': 36, 'min_child_weight': 0.02592867165375841, 'learning_rate': 0.4199985131123183, 'subsample': 0.8364038352531569, 'colsample_bylevel': 0.9602017468771757, 'colsample_bytree': 0.9993271961638156, 'reg_alpha': 0.013752465699057812, 'reg_lambda': 2.3960839280024553, 'FLAML_sample_size': 73102}"
+extra_tree,1,0.485,0.46,0.682,"{'n_estimators': 4, 'max_features': 0.19611613513818404, 'max_leaves': 4, 'criterion': 'gini', 'FLAML_sample_size': 10000}"

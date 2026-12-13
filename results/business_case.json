@@ -1,0 +1,60 @@
+{
+  "All": {
+    "bookings": 27830,
+    "cancel_rate": 0.412,
+    "flagged": 14083,
+    "flagged_per_day": 92.0,
+    "second_contacts": 4900,
+    "contacts_per_day": 124.1,
+    "precision": 0.692,
+    "recall": 0.851,
+    "revenue_lost_to_cancellations": 5971444,
+    "expected_saved_revenue": 675305,
+    "saved_contact1": 588007,
+    "saved_contact2": 87298,
+    "expected_saved_bookings": 1226,
+    "contact_cost": 94915,
+    "net_benefit": 580390
+  },
+  "City Hotel": {
+    "bookings": 19102,
+    "cancel_rate": 0.439,
+    "flagged": 10496,
+    "flagged_per_day": 68.6,
+    "second_contacts": 3686,
+    "contacts_per_day": 92.7,
+    "precision": 0.689,
+    "recall": 0.862,
+    "revenue_lost_to_cancellations": 3563222,
+    "expected_saved_revenue": 369281,
+    "saved_contact1": 319138,
+    "saved_contact2": 50143,
+    "expected_saved_bookings": 854,
+    "contact_cost": 70910,
+    "net_benefit": 298371
+  },
+  "Resort Hotel": {
+    "bookings": 8728,
+    "cancel_rate": 0.351,
+    "flagged": 3587,
+    "flagged_per_day": 23.4,
+    "second_contacts": 1214,
+    "contacts_per_day": 31.4,
+    "precision": 0.703,
+    "recall": 0.822,
+    "revenue_lost_to_cancellations": 2408221,
+    "expected_saved_revenue": 306024,
+    "saved_contact1": 268868,
+    "saved_contact2": 37155,
+    "expected_saved_bookings": 371,
+    "contact_cost": 24005,
+    "net_benefit": 282019
+  },
+  "assumptions": {
+    "threshold": 0.22,
+    "cost_per_contact_eur": 5.0,
+    "save_rate": 0.15,
+    "test_period": "2017-04-01 to 2017-08-31",
+    "days": 153
+  }
+}
